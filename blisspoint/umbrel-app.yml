@@ -26,7 +26,7 @@ dependencies: []
 repo: https://github.com/heatpunk/blisspoint
 support: https://github.com/heatpunk/blisspoint/issues
 port: 3847
-icon: https://raw.githubusercontent.com/heatpunk/umbrel-app-store/main/heatpunk-blisspoint/icon.png
+icon: https://raw.githubusercontent.com/heatpunk/umbrel-app-store/main/blisspoint/icon.png
 gallery: []
 path: ""
 defaultUsername: ""
@@ -34,6 +34,4 @@ defaultPassword: ""
 submitter: heatpunk
 submission: https://github.com/getumbrel/umbrel-apps
 releaseNotes: >-
-  The real Blisspoint icon now shows everywhere, clearer start-screen
-  instruction, and board count no longer flickers during power-target
-  cool-down.
+  Updated to Blisspoint 0.5.3. Fixed custom miner password authentication for power control and pause/resume. Added StartOS SDK 2.0 support and improved LAN discovery.
