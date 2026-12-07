@@ -27,7 +27,8 @@ repo: https://github.com/heatpunk/blisspoint
 support: https://github.com/heatpunk/blisspoint/issues
 port: 3847
 icon: https://raw.githubusercontent.com/heatpunk/umbrel-app-store/main/heatpunk-blisspoint/icon.png
-gallery: []
+gallery:
+  - https://raw.githubusercontent.com/heatpunk/umbrel-app-store/main/docs/gallery/065-dark-light.jpg
 path: ""
 defaultUsername: ""
 defaultPassword: ""
